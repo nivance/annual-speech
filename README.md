@@ -1,8 +1,6 @@
-# 跨年演讲 · 公众号原文 Markdown 归档
+# 历年跨年演讲 · 公众号原文 Markdown 归档
 
-来源：用户整理的 39 条微信公众号原文链接；2027-01-01 通过 ego-browser 逐篇抓取 `#js_content` 正文，转存为 Markdown，并保留原文配图（统一存放在 `附件/` 目录）；每篇文件头部保留公众号名、发布时间与原文链接。许可协议：MIT + NO CLAUDE License (MITNC-1.0)，详见 [LICENSE](LICENSE)。
-
-共 39 篇，全部抓取成功。
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 ## 罗振宇·时间的朋友
 
@@ -109,10 +107,3 @@
 - 2019：https://mp.weixin.qq.com/s/syp-APb6ftvxkto5x6dAug
 - 2018：https://mp.weixin.qq.com/s/YHnIo4NwXf95ktasx9STng
 - 2017：https://mp.weixin.qq.com/s/SOnO8uWN2IuPKJpmbo2A8Q
-
-## 抓取情况说明
-
-- 罗振宇 2016 为「精华版（抢鲜看）」、2017 为「全回顾」，其余年份为未删减全文或全文稿（含全套PPT说明）。
-- 吴晓波 2015–2019 标题标注为「演讲整理」，2020 起为「演讲全文」。
-- 吴声 2026 对应「2026香港吴声年度演讲：下一代消费者，身体感、创造欲、信息祛魅」，属立秋/新物种爆炸场，非 12 月跨年场。
-- 明细清单见 [_manifest.json](_manifest.json)。
