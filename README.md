@@ -33,17 +33,23 @@
 
 | 年份 | 标题 | 字数 | 文件 |
 | --- | --- | --- | --- |
-| [2026](https://mp.weixin.qq.com/s/k03vsfrjgPF2DHUk3O3WKw) | 吴晓波：AI闪耀中国2026（年度演讲全文） | 29341 | [吴晓波：AI闪耀中国2026（年度演讲全文）.md](吴晓波·年终秀/2026_吴晓波：AI闪耀中国2026（年度演讲全文）.md) |
-| [2025](https://mp.weixin.qq.com/s/5ZpmnwdJrDhRN-HPPhx5GQ) | 吴晓波：“AI闪耀中国”2025（年度演讲全文） | 30863 | [吴晓波：“AI闪耀中国”2025（年度演讲全文）.md](吴晓波·年终秀/2025_吴晓波：“AI闪耀中国”2025（年度演讲全文）.md) |
-| [2024](https://mp.weixin.qq.com/s/a-HdqMYvUeyDu8hIWAeNUQ) | 吴晓波：预见2024，定力至上 | 34271 | [吴晓波：定力至上（工厂年终秀演讲全文）.md](吴晓波·年终秀/2024_吴晓波：定力至上（工厂年终秀演讲全文）.md) |
-| [2023](https://mp.weixin.qq.com/s/pWFyJSC8p4jxRqHkw2ugFQ) | 吴晓波：预见2023，勇敢者的方法论 | 24817 | [吴晓波：勇敢者的方法论（年终秀演讲全文）.md](吴晓波·年终秀/2023_吴晓波：勇敢者的方法论（年终秀演讲全文）.md) |
-| [2022](https://mp.weixin.qq.com/s/FcY2qeDJbbCOFup2x5ueMA) | 吴晓波：预见2022，K型时代的新活法 | 17184 | [吴晓波：预见2022，K型时代的新活法（跨年演讲全文）.md](吴晓波·年终秀/2022_吴晓波：预见2022，K型时代的新活法（跨年演讲全文）.md) |
-| [2021](https://mp.weixin.qq.com/s/mf_5I6jXHubGfDI7P5iblw) | 吴晓波：遇见2021，勇敢者的心 | 14388 | [吴晓波：遇见2021，影响我们的六个周期（跨年演讲全文）.md](吴晓波·年终秀/2021_吴晓波：遇见2021，影响我们的六个周期（跨年演讲全文）.md) |
+| [2026](https://mp.weixin.qq.com/s/k03vsfrjgPF2DHUk3O3WKw) | 吴晓波：AI闪耀中国2026 | 29341 | [吴晓波：AI闪耀中国2026（年度演讲全文）.md](吴晓波·年终秀/2026_吴晓波：AI闪耀中国2026（年度演讲全文）.md) |
+| [2025](https://mp.weixin.qq.com/s/5ZpmnwdJrDhRN-HPPhx5GQ) | 吴晓波：“AI闪耀中国”2025 | 30863 | [吴晓波：“AI闪耀中国”2025（年度演讲全文）.md](吴晓波·年终秀/2025_吴晓波：“AI闪耀中国”2025（年度演讲全文）.md) |
+| [2024](https://mp.weixin.qq.com/s/67FJwMuXCNAUBJRZw0MYdg) | 吴晓波：预见2025 |  |  |
+| [2023](https://mp.weixin.qq.com/s/a-HdqMYvUeyDu8hIWAeNUQ) | 吴晓波：预见2024，寻找时代的定力 | 34271 | [吴晓波：定力至上（工厂年终秀演讲全文）.md](吴晓波·年终秀/2024_吴晓波：定力至上（工厂年终秀演讲全文）.md) |
+| [2022](https://mp.weixin.qq.com/s/pWFyJSC8p4jxRqHkw2ugFQ) | 吴晓波：预见2023：敢者的方法论 | 24817 | [吴晓波：勇敢者的方法论（年终秀演讲全文）.md](吴晓波·年终秀/2023_吴晓波：勇敢者的方法论（年终秀演讲全文）.md) |
+| [2021](https://mp.weixin.qq.com/s/FcY2qeDJbbCOFup2x5ueMA) | 吴晓波：预见2022，K型时代的新活法 | 17184 | [吴晓波：预见2022，K型时代的新活法（跨年演讲全文）.md](吴晓波·年终秀/2022_吴晓波：预见2022，K型时代的新活法（跨年演讲全文）.md) |
+| [2021](https://mp.weixin.qq.com/s/mf_5I6jXHubGfDI7P5iblw) | 吴晓波：遇见2021，影响我们的六个周期 | 14388 | [吴晓波：遇见2021，影响我们的六个周期（跨年演讲全文）.md](吴晓波·年终秀/2021_吴晓波：遇见2021，影响我们的六个周期（跨年演讲全文）.md) |
+| [2020](https://mp.weixin.qq.com/s/1reqhpuziQBTXwyBa-GyzQ) | 吴晓波：预见2021 |  |  |
 | [2020](https://mp.weixin.qq.com/s/pFWGBOKgP0HFEVnYCSdWvQ) | 吴晓波：遇见2020 | 11573 | [吴晓波：遇见2020演讲全文.md](吴晓波·年终秀/2020_吴晓波：你是我的柳暗花明（遇见2020演讲全文）.md) |
-| [2019](https://mp.weixin.qq.com/s/XGajPmyOE2c7oRWL97qEDg) | 吴晓波：预见2019 | 12929 | [吴晓波：预见2019（演讲全文）_ 吴晓波年终秀.md](吴晓波·年终秀/2019_吴晓波：预见2019（演讲全文）_%20吴晓波年终秀.md) |
-| [2018](https://mp.weixin.qq.com/s/f5q_6LImbHMHJwtrYwRF-Q) | 吴晓波：预见2018 | 9504 | [吴晓波：预见2018（演讲全文整理）.md](吴晓波·年终秀/2018_吴晓波：预见2018（演讲全文整理）_%20吴晓波年终秀.md) |
-| [2017](https://mp.weixin.qq.com/s/avCt39NsNQGH8yLSw_iN-g) | 吴晓波：预见2017 | 4937 | [吴晓波：预见2017（演讲全文整理）.md](吴晓波·年终秀/2017_吴晓波：预见2017（演讲全文整理）.md) |
+| [2019](https://mp.weixin.qq.com/s/jJENdOAqkoNBZUkqvpUR6w) | 吴晓波：预见2020 |  |  |
+| [2019](https://mp.weixin.qq.com/s/g53Oq8zlt4upmNUFwELOeg) | 吴晓波：遇见2019 |  |  |
+| [2018](https://mp.weixin.qq.com/s/XGajPmyOE2c7oRWL97qEDg) | 吴晓波：预见2019 | 12929 | [吴晓波：预见2019（演讲全文）_ 吴晓波年终秀.md](吴晓波·年终秀/2019_吴晓波：预见2019（演讲全文）_%20吴晓波年终秀.md) |
+| [2017](https://mp.weixin.qq.com/s/f5q_6LImbHMHJwtrYwRF-Q) | 吴晓波：预见2018 | 9504 | [吴晓波：预见2018（演讲全文整理）.md](吴晓波·年终秀/2018_吴晓波：预见2018（演讲全文整理）_%20吴晓波年终秀.md) |
+| [2017](https://mp.weixin.qq.com/s/MCRCgnqreGw-D8W-AM-guA) | 吴晓波：遇见2018 |  |  |
+| [2016](https://mp.weixin.qq.com/s/avCt39NsNQGH8yLSw_iN-g) | 吴晓波：预见2017 | 4937 | [吴晓波：预见2017（演讲全文整理）.md](吴晓波·年终秀/2017_吴晓波：预见2017（演讲全文整理）.md) |
 | [2016](https://mp.weixin.qq.com/s/5dy6Mrqkns2ly8YWwkw8Zw) | 吴晓波：遇见2016 | 4880 | [吴晓波：遇见2016（演讲全文整理）.md](吴晓波·年终秀/2016_吴晓波：遇见2016（演讲全文整理）.md) |
+| [2015](https://mp.weixin.qq.com/s/jbNa51zrz45vbZ1Msdch9w) | 吴晓波：预见2016 |  |  |
 | [2015](https://mp.weixin.qq.com/s/Q0sJQRciX3EomwQztrDs_A) | 吴晓波：遇见2015 | 3314 | [吴晓波：遇见2015（演讲整理）.md](吴晓波·年终秀/2015_吴晓波：遇见2015（演讲整理）.md) |
 
 ## 吴声·年度商业演讲
